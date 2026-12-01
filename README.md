@@ -2,6 +2,8 @@
 SrBinOS Arduino UNO Studio
 SrBinOS Arduino UNO Studio je nativna grafička aplikacija i USB-Serial komunikacioni sistem za SrBinOS, razvijena za direktno programiranje, kontrolu pinova i rad sa trajnom EEPROM memorijom Arduino UNO (ATmega328P / CH340) mikrokontrolera.
 
+<img width="958" height="522" alt="studio" src="https://github.com/user-attachments/assets/f01aaa86-b623-426f-b09a-29d9c96f4de7" />
+
 ========================================================================
 # GLAVNE MOGUĆNOSTI
 
